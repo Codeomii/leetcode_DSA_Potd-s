@@ -349,6 +349,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Dynamic Programming
 |  |
@@ -454,6 +455,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
