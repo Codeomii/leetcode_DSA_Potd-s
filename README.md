@@ -179,6 +179,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [0001-two-sum](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0001-two-sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0739-daily-temperatures](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0835-image-overlap) |
 | [1202-smallest-string-with-swaps](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1254-number-of-closed-islands) |
@@ -513,6 +514,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [0094-binary-tree-inorder-traversal](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0678-valid-parenthesis-string](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1021-remove-outermost-parentheses) |
@@ -603,6 +605,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
