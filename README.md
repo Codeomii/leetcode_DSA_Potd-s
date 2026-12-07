@@ -177,6 +177,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0001-two-sum) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0835-image-overlap) |
 | [1202-smallest-string-with-swaps](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1202-smallest-string-with-swaps) |
@@ -381,6 +382,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1201-ugly-number-iii) |
@@ -508,6 +510,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [0020-valid-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0094-binary-tree-inorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0678-valid-parenthesis-string](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0921-minimum-add-to-make-parentheses-valid) |
