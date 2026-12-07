@@ -177,6 +177,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0001-two-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0739-daily-temperatures](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0739-daily-temperatures) |
@@ -511,6 +512,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | ------- |
 | [0020-valid-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0032-longest-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0678-valid-parenthesis-string](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0678-valid-parenthesis-string) |
@@ -605,6 +607,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -674,4 +677,8 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2097-valid-arrangement-of-pairs) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
