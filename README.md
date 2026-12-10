@@ -200,6 +200,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [2097-valid-arrangement-of-pairs](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2747-count-zero-request-servers) |
@@ -246,6 +247,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -599,6 +601,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
