@@ -231,6 +231,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3903-smallest-stable-index-i) |
@@ -460,6 +461,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3886-sum-of-sortable-integers) |
 ## Binary Search
 |  |
