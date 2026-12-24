@@ -413,6 +413,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1201-ugly-number-iii) |
@@ -723,4 +724,8 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
