@@ -272,6 +272,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | ------- |
 | [0100-same-tree](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -415,6 +416,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | [0150-evaluate-reverse-polish-notation](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0319-bulb-switcher](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1352-product-of-the-last-k-numbers) |
@@ -448,6 +450,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1254-number-of-closed-islands) |
@@ -579,6 +582,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3882-minimum-xor-path-in-a-grid) |
