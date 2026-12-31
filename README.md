@@ -288,6 +288,7 @@ If you're also on a DSA journey, feel free to connect and grow together 🚀
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/2097-valid-arrangement-of-pairs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Codeomii/leetcode_DSA_Potd-s/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
